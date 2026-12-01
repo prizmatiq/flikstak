@@ -58,7 +58,8 @@
    "lb": 4.19,
    "imdb": 8.2,
    "c": [
-    "pt"
+    "pt",
+    "dolin-world-cinema"
    ],
    "g": [
     "Drama",
@@ -4303,7 +4304,8 @@
    "c": [
     "su",
     "mb",
-    "bc"
+    "bc",
+    "dolin-world-cinema"
    ],
    "g": [
     "Mystery",
@@ -12218,7 +12220,8 @@
    "imdb": 8.2,
    "c": [
     "mb",
-    "lv"
+    "lv",
+    "dolin-world-cinema"
    ],
    "g": [
     "Mystery",
@@ -13086,7 +13089,8 @@
    "c": [
     "lt",
     "ep",
-    "jp"
+    "jp",
+    "dolin-world-cinema"
    ],
    "g": [
     "Animation",
@@ -18133,7 +18137,8 @@
    "lb": 4.52,
    "imdb": 8.7,
    "c": [
-    "ed"
+    "ed",
+    "dolin-world-cinema"
    ],
    "g": [
     "Documentary",
@@ -22567,7 +22572,9 @@
    "r": null,
    "lb": 3.86,
    "imdb": 7.4,
-   "c": [],
+   "c": [
+    "dolin-world-cinema"
+   ],
    "imdbId": "tt0084345",
    "idLock": true,
    "tmdbId": 83491,
@@ -23385,6 +23392,22 @@
    "c1": "#233749",
    "c2": "#6E483B",
    "bg": "posters/indie-cinema/Hki_m5tEs6o.jpg"
+  },
+  {
+   "id": "youtube-feels-like-a-cinema",
+   "name": "Films That Make YouTube Feel Like a Cinema",
+   "desc": "Four shorts from the Instagram selection, in slide order.",
+   "size": "W",
+   "c1": "#0659C8",
+   "c2": "#FFD43A"
+  },
+  {
+   "id": "dolin-world-cinema",
+   "name": "World Cinema Masterpieces — Anton Dolin",
+   "desc": "Ten films in chapter order from Radio Dolin’s January 2025 episode.",
+   "size": "W",
+   "c1": "#222831",
+   "c2": "#B6AD98"
   }
  ]
 }
