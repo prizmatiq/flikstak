@@ -419,5 +419,37 @@
    "this is us|2025",
    "one last walk|2026"
   ]
+ },
+ "youtube-feels-like-a-cinema": {
+  "name": "Films That Make YouTube Feel Like a Cinema",
+  "desc": "Four shorts from the Instagram selection, in slide order.",
+  "size": "W",
+  "c1": "#0659C8",
+  "c2": "#FFD43A",
+  "ids": [
+   "i'm stuck in a time loop.|2026",
+   "jerry|2026",
+   "the last person you hooked up with dies|2026",
+   "when the radio goes silent|2026"
+  ]
+ },
+ "dolin-world-cinema": {
+  "name": "World Cinema Masterpieces — Anton Dolin",
+  "desc": "Ten films in chapter order from Radio Dolin’s January 2025 episode.",
+  "size": "W",
+  "c1": "#222831",
+  "c2": "#B6AD98",
+  "ids": [
+   "citizen kane|1941",
+   "mulholland drive|2001",
+   "vertigo|1958",
+   "jeanne dielman, 23, quai du commerce, 1080 bruxelles|1975",
+   "tokyo story|1953",
+   "in the mood for love|2000",
+   "the rules of the game|1939",
+   "my friend ivan lapshin|1985",
+   "spirited away|2001",
+   "shoah|1985"
+  ]
  }
 }
