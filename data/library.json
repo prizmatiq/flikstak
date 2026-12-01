@@ -23235,15 +23235,42 @@
    "n": "",
    "w": false,
    "r": null,
-   "lb": null,
-   "imdb": null,
+   "lb": 2.84,
+   "imdb": 6.4,
    "c": [],
    "g": [
     "Thriller",
     "Sci-Fi"
    ],
    "type": "film",
-   "runtime": 140
+   "runtime": 138,
+   "imdbId": "tt12747748",
+   "overview": "A family's getaway to a luxurious rental home takes an ominous turn when a cyberattack knocks out their devices, and two strangers appear at their door.",
+   "poster": "https://image.tmdb.org/t/p/w500/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
+   "v": 3,
+   "cast": [
+    "Julia Roberts",
+    "Ethan Hawke",
+    "Mahershala Ali",
+    "Myha'la"
+   ],
+   "tmdbId": 726209,
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5cRw2QHQz5bp7W2KLdSpZoFoTTw.jpg",
+   "trailer": "xM4ILvKeTxs",
+   "castP": [
+    "https://image.tmdb.org/t/p/w185/fQacAdIa1WUNChQ6FgEko13eqOA.jpg",
+    "https://image.tmdb.org/t/p/w185/tetqNmgcHmmtVjCag1clynK20F6.jpg",
+    "https://image.tmdb.org/t/p/w185/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg",
+    "https://image.tmdb.org/t/p/w185/hRc3igngt5dkpM08i0a3z7gkYWa.jpg"
+   ],
+   "dirP": [
+    {
+     "n": "Sam Esmail",
+     "p": "https://image.tmdb.org/t/p/w185/mej39wMtNDsOI5HklLb65QAiM6K.jpg"
+    }
+   ],
+   "imdbVotes": 250832,
+   "lbUrl": "https://letterboxd.com/film/leave-the-world-behind-2023/"
   }
  ],
  "cols": [
