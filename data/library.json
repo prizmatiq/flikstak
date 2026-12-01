@@ -23180,6 +23180,36 @@
    ],
    "imdbVotes": 33875,
    "lbUrl": "https://letterboxd.com/film/the-rules-of-the-game/"
+  },
+  {
+   "id": "perfect days|2023",
+   "t": "Perfect Days",
+   "y": 2023,
+   "d": "Wim Wenders",
+   "n": "Double feature with Train Dreams (2025), recommended by @daria_selischeva on Threads.",
+   "w": false,
+   "r": null,
+   "lb": null,
+   "imdb": null,
+   "c": [
+    "qc"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "type": "film",
+   "imdbId": "tt27503384",
+   "tmdbId": 976893,
+   "runtime": 124,
+   "cast": [
+    "Koji Yakusho",
+    "Tokio Emoto",
+    "Arisa Nakano",
+    "Aoi Yamada"
+   ],
+   "overview": "Hirayama cleans public toilets in Tokyo. Cassettes, books and photographs of trees fill the hours between his rounds, until a visitor interrupts his routine.",
+   "poster": "https://image.tmdb.org/t/p/w500/mjEk5Wwx6TYVqw29zSaUHclMIgp.jpg",
+   "lbUrl": "https://letterboxd.com/film/perfect-days-2023/"
   }
  ],
  "cols": [
