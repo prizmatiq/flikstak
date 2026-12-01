@@ -1,5 +1,5 @@
 {
- "_help": "Manual corrections. Key = film id (title|year in lowercase, as first added). imdbId fixes a wrong match, poster sets a picture, t renames, d corrects the director, trailer = YouTube video id, cast = list of names, n = note (empty string removes it). The enrich script applies these on every run. w = watched (true/false), wd = month watched (\"2026-08\"), rev = my review, revT = its title; these three are applied once, so later edits in the web app stay. watch = link to the full film (shows a Watch button instead of Trailer). overview = a curated synopsis, preserved after metadata lookups.",
+ "_help": "Manual corrections. Key = film id (title|year in lowercase, as first added). imdbId fixes a wrong match, poster sets a picture, t renames, d corrects the director, runtime sets a manual duration in minutes, trailer = YouTube video id, cast = list of names, n = note (empty string removes it). The enrich script applies these on every run. w = watched (true/false), wd = month watched (\"2026-08\"), rev = my review, revT = its title; these three are applied once, so later edits in the web app stay. watch = link to the full film (shows a Watch button instead of Trailer). overview = a curated synopsis, preserved after metadata lookups.",
  "onibaba|1964": {
   "imdbId": "tt0058430",
   "poster": "https://image.tmdb.org/t/p/w500/6IuG74QxgELxmJToIfVNJlsTrMp.jpg"
@@ -610,5 +610,8 @@
  },
  "one last walk|2026": {
   "overview": "Ray and Tess walk side by side down a residential street. Hanging over their time together is a question neither can put a number to: how much longer do they have?"
+ },
+ "leave the world behind|2023": {
+  "runtime": 140
  }
 }
