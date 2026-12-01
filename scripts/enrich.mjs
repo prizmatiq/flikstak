@@ -134,7 +134,6 @@ for (const f of lib.films) {
   if (fx.watch !== undefined) f.watch = fx.watch || null; // link to the full film (e.g. a short on YouTube) — replaces the Trailer button
   if (Array.isArray(fx.cast)) f.cast = fx.cast;
   if (fx.n !== undefined) f.n = fx.n;
-  if (Number.isFinite(fx.runtime)) f.runtime = fx.runtime;
   // Watched / month watched / review (rev) and its title (revT). Applied only when the fix itself changes, so later edits made in the web app aren't overwritten.
   const wk = JSON.stringify([fx.w, fx.wd, fx.rev, fx.revT]);
   if ((fx.w !== undefined || fx.wd !== undefined || fx.rev !== undefined || fx.revT !== undefined) && f.fxW !== wk) {
