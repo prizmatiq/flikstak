@@ -4888,5 +4888,167 @@
   "r": null,
   "lb": null,
   "imdb": null
+ },
+ {
+  "id": "i'm stuck in a time loop.|2026",
+  "type": "short",
+  "t": "I'm Stuck in a Time Loop.",
+  "y": 2026,
+  "d": "Skyler Fulton",
+  "g": [
+   "Short",
+   "Comedy"
+  ],
+  "c": [
+   "youtube-feels-like-a-cinema"
+  ],
+  "n": "Almost Friday TV",
+  "w": false,
+  "r": null,
+  "lb": null,
+  "imdb": null,
+  "watch": "https://www.youtube.com/watch?v=oyeTEzDUYow",
+  "poster": "https://i.ytimg.com/vi/oyeTEzDUYow/hqdefault.jpg",
+  "posterLock": true
+ },
+ {
+  "id": "jerry|2026",
+  "type": "short",
+  "t": "Jerry",
+  "y": 2026,
+  "d": "Grant Davis",
+  "g": [
+   "Short",
+   "Comedy"
+  ],
+  "c": [
+   "youtube-feels-like-a-cinema"
+  ],
+  "n": "Grant Davis",
+  "w": false,
+  "r": null,
+  "lb": null,
+  "imdb": null,
+  "watch": "https://www.youtube.com/watch?v=zb5kf3rsTzc",
+  "poster": "https://i.ytimg.com/vi/zb5kf3rsTzc/hqdefault.jpg",
+  "posterLock": true
+ },
+ {
+  "id": "the last person you hooked up with dies|2026",
+  "type": "short",
+  "t": "The Last Person You Hooked Up With Dies",
+  "y": 2026,
+  "d": "Elizabeth Archer",
+  "g": [
+   "Short",
+   "Comedy"
+  ],
+  "c": [
+   "youtube-feels-like-a-cinema"
+  ],
+  "n": "Almost Friday TV",
+  "w": false,
+  "r": null,
+  "lb": null,
+  "imdb": null,
+  "watch": "https://www.youtube.com/watch?v=aQ-HegAm6us",
+  "poster": "https://i.ytimg.com/vi/aQ-HegAm6us/hqdefault.jpg",
+  "posterLock": true
+ },
+ {
+  "id": "when the radio goes silent|2026",
+  "type": "short",
+  "t": "When the Radio Goes Silent",
+  "y": 2026,
+  "d": "Isabella Alfaro and Trence Gillem",
+  "g": [
+   "Short",
+   "Thriller"
+  ],
+  "c": [
+   "youtube-feels-like-a-cinema"
+  ],
+  "n": "Weird Fishes Productions",
+  "w": false,
+  "r": null,
+  "lb": null,
+  "imdb": null,
+  "watch": "https://www.youtube.com/watch?v=N4u0nC9XOEw",
+  "poster": "https://i.ytimg.com/vi/N4u0nC9XOEw/hqdefault.jpg",
+  "posterLock": true
+ },
+ {
+  "id": "jeanne dielman, 23, quai du commerce, 1080 bruxelles|1975",
+  "type": "film",
+  "t": "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles",
+  "y": 1975,
+  "d": "Chantal Akerman",
+  "g": [
+   "Drama"
+  ],
+  "c": [
+   "dolin-world-cinema"
+  ],
+  "n": "",
+  "w": false,
+  "r": null,
+  "lb": null,
+  "imdb": null
+ },
+ {
+  "id": "tokyo story|1953",
+  "type": "film",
+  "t": "Tokyo Story",
+  "y": 1953,
+  "d": "Yasujirō Ozu",
+  "g": [
+   "Drama"
+  ],
+  "c": [
+   "dolin-world-cinema"
+  ],
+  "n": "",
+  "w": false,
+  "r": null,
+  "lb": null,
+  "imdb": null
+ },
+ {
+  "id": "in the mood for love|2000",
+  "type": "film",
+  "t": "In the Mood for Love",
+  "y": 2000,
+  "d": "Wong Kar-wai",
+  "g": [
+   "Drama",
+   "Romance"
+  ],
+  "c": [
+   "dolin-world-cinema"
+  ],
+  "n": "",
+  "w": false,
+  "r": null,
+  "lb": null,
+  "imdb": null
+ },
+ {
+  "id": "the rules of the game|1939",
+  "type": "film",
+  "t": "The Rules of the Game",
+  "y": 1939,
+  "d": "Jean Renoir",
+  "g": [
+   "Drama",
+   "Comedy"
+  ],
+  "c": [
+   "dolin-world-cinema"
+  ],
+  "n": "",
+  "w": false,
+  "r": null,
+  "lb": null,
+  "imdb": null
  }
 ]
