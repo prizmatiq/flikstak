@@ -23271,6 +23271,48 @@
    ],
    "imdbVotes": 251003,
    "lbUrl": "https://letterboxd.com/film/leave-the-world-behind-2023/"
+  },
+  {
+   "id": "whisper of the heart|1995",
+   "t": "Whisper of the Heart",
+   "y": 1995,
+   "d": "Yoshifumi Kondo",
+   "n": "",
+   "w": false,
+   "r": null,
+   "lb": null,
+   "imdb": null,
+   "c": [],
+   "g": [
+    "Animation",
+    "Drama",
+    "Romance"
+   ],
+   "imdbId": "tt0113824",
+   "poster": null,
+   "runtime": null,
+   "overview": null
+  },
+  {
+   "id": "the cat returns|2002",
+   "t": "The Cat Returns",
+   "y": 2002,
+   "d": "Hiroyuki Morita",
+   "n": "",
+   "w": false,
+   "r": null,
+   "lb": null,
+   "imdb": null,
+   "c": [],
+   "g": [
+    "Animation",
+    "Fantasy",
+    "Adventure"
+   ],
+   "imdbId": "tt0347618",
+   "poster": null,
+   "runtime": null,
+   "overview": null
   }
  ],
  "cols": [
