@@ -23280,8 +23280,8 @@
    "n": "",
    "w": false,
    "r": null,
-   "lb": null,
-   "imdb": null,
+   "lb": 4.19,
+   "imdb": 7.8,
    "c": [],
    "g": [
     "Animation",
@@ -23289,9 +23289,33 @@
     "Romance"
    ],
    "imdbId": "tt0113824",
-   "poster": null,
-   "runtime": null,
-   "overview": null
+   "poster": "https://image.tmdb.org/t/p/w500/5FROLD8zpWFs9ja7aYho1uOMJHg.jpg",
+   "runtime": 111,
+   "overview": "A love story between a girl who loves reading books and a boy who has previously checked out all of the library books she chooses.",
+   "v": 3,
+   "cast": [
+    "Yoko Honna",
+    "Issey Takahashi",
+    "Takashi Tachibana",
+    "Shigeru Muroi"
+   ],
+   "tmdbId": 37797,
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rphor0XQcYO4CQoQ6auaQm3UPap.jpg",
+   "trailer": "J4lXUZTPAXg",
+   "castP": [
+    "https://image.tmdb.org/t/p/w185/g3rdj5AR2lsl8cpDj99LsKfl6DH.jpg",
+    "https://image.tmdb.org/t/p/w185/o5V869FSj4cCS0gnpHrlbX3xV9v.jpg",
+    "https://image.tmdb.org/t/p/w185/d4zv8UFru7bEYZ9hOc8vzxfCqP6.jpg",
+    "https://image.tmdb.org/t/p/w185/83lMnQ6vW1ZhzNH4xOVPcwA5su2.jpg"
+   ],
+   "dirP": [
+    {
+     "n": "Yoshifumi Kondo",
+     "p": "https://image.tmdb.org/t/p/w185/j4AdlDyugpfp5tsIC2QZqd8zxnm.jpg"
+    }
+   ],
+   "imdbVotes": 85868,
+   "lbUrl": "https://letterboxd.com/film/whisper-of-the-heart/"
   },
   {
    "id": "the cat returns|2002",
@@ -23309,7 +23333,7 @@
     "Fantasy",
     "Adventure"
    ],
-   "imdbId": "tt0347618",
+   "imdbId": null,
    "poster": null,
    "runtime": null,
    "overview": null
